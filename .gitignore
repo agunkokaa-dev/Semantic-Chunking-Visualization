@@ -1,0 +1,13 @@
+# Abaikan virtual environment
+venv/
+
+# Abaikan cache Python
+__pycache__/
+*.pyc
+
+# Abaikan notebook checkpoints
+.ipynb_checkpoints/
+
+# Abaikan file sistem
+.DS_Store
+Thumbs.db
